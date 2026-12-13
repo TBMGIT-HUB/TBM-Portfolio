@@ -1,6 +1,6 @@
 # TBM-Portfolio
 
-Hi, I'm **Thomas Bellion Masson**, an Engineering student passionate about **mechanical design, embedded hardware, software development, and robotics**.
+Hi, I'm **Thomas Bellion Masson**, an Engineering student passionate about **mechanical design, embedded hardware, software development, robotics and haptic devices for the medical field**.
 
 This repository serves as my central portfolio: every showcased project has its own dedicated folder here—either hosting the project files directly or serving as a reference entry linking to its standalone GitHub repository.
 
