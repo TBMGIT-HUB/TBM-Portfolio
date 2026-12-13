@@ -1,0 +1,79 @@
+Option Explicit
+Dim swApp As Object
+Dim dossier As String
+
+Sub main()
+  Set swApp = Application.SldWorks
+  dossier = swApp.GetCurrentMacroPathFolder() & "\"
+  P_01_support_bobine
+  P_02_support_peau
+  P_03_entretoise_0p5
+  P_04_entretoise_1p0
+  P_05_moule_disque
+  P_06_moule_membrane_bas
+  P_07_moule_membrane_noyau
+  MsgBox "Termine : verifier les 7 fichiers SLDPRT dans " & dossier
+End Sub
+
+' Cotes en mm : (rayon, hauteur)
+Sub P_01_support_bobine()
+  Construire "01_support_bobine", "2.1,0;2.9,0;2.9,0.3;2.35,0.3;2.35,3.05;2.9,3.05;2.9,3.55;2.35,3.55;2.35,4.73;2.65,4.73;2.65,5.03;2.1,5.03"
+End Sub
+
+' Cotes en mm : (rayon, hauteur)
+Sub P_02_support_peau()
+  Construire "02_support_peau", "3.6,0;7,0;7,0.4;4.8,0.4;4.8,2;3.6,2"
+End Sub
+
+' Cotes en mm : (rayon, hauteur)
+Sub P_03_entretoise_0p5()
+  Construire "03_entretoise_0p5", "2.25,0;3.5,0;3.5,0.5;2.25,0.5"
+End Sub
+
+' Cotes en mm : (rayon, hauteur)
+Sub P_04_entretoise_1p0()
+  Construire "04_entretoise_1p0", "2.25,0;3.5,0;3.5,1;2.25,1"
+End Sub
+
+' Cotes en mm : (rayon, hauteur)
+Sub P_05_moule_disque()
+  Construire "05_moule_disque", "0,0;5,0;5,2;1.95,2;1.95,1.7;0.95,1.7;0.95,2;0,2"
+End Sub
+
+' Cotes en mm : (rayon, hauteur)
+Sub P_06_moule_membrane_bas()
+  Construire "06_moule_membrane_bas", "0,0;6,0;6,5.1;4.5,5.1;4.5,4.1;3.8,4.1;3.8,3.6;3.3,3.6;3.3,4.1;2.95,4.1;2.95,2.7;2.68,2.7;2.68,1.5;0,1.5"
+End Sub
+
+' Cotes en mm : (rayon, hauteur)
+Sub P_07_moule_membrane_noyau()
+  Construire "07_moule_membrane_noyau", "0,1.9;2.32,1.9;2.32,3.03;2.65,3.03;2.65,3.32;2.35,3.32;2.35,4.1;4.45,4.1;4.45,6.1;0,6.1"
+End Sub
+
+Sub Construire(nom As String, profil As String)
+  Dim m As Object, f As Object, pts() As String, a() As String, b() As String
+  Dim i As Integer, n As Integer
+  Set m = swApp.NewDocument(swApp.GetUserPreferenceStringValue(8), 0, 0, 0)
+  If m Is Nothing Then
+    MsgBox "Aucun modele de piece par defaut. Le definir dans Options > Emplacements par defaut."
+    End
+  End If
+  Set f = m.FirstFeature
+  Do While f.GetTypeName2 <> "RefPlane"
+    Set f = f.GetNextFeature
+  Loop
+  f.Select2 False, 0
+  m.SketchManager.InsertSketch True
+  m.SketchManager.AddToDB = True
+  m.SketchManager.CreateCenterLine 0, -0.002, 0, 0, 0.008, 0
+  pts = Split(profil, ";")
+  n = UBound(pts)
+  For i = 0 To n
+    a = Split(pts(i), ",")
+    b = Split(pts((i + 1) Mod (n + 1)), ",")
+    m.SketchManager.CreateLine Val(a(0)) / 1000, Val(a(1)) / 1000, 0, Val(b(0)) / 1000, Val(b(1)) / 1000, 0
+  Next i
+  m.SketchManager.AddToDB = False
+  m.FeatureManager.FeatureRevolve2 True, True, False, False, False, False, 0, 0, 6.28318530717959, 0, False, False, 0.01, 0.01, 0, 0, 0, True, True, True
+  m.SaveAs3 dossier & nom & ".SLDPRT", 0, 1
+End Sub

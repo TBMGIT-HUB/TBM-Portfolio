@@ -1,0 +1,30 @@
+# SolidWorks temporary / lock files
+~$*
+*.TMP
+
+# Rhino backups
+*.3dmbak
+*.rhl
+
+# KiCad temporary & backup files
+*-backups/
+.history/
+*.kicad_prl
+*.lck
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ropeproject/
+
+# C# / .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db

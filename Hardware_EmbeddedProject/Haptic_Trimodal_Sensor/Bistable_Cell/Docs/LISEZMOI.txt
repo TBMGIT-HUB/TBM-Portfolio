@@ -1,0 +1,15 @@
+﻿OBTENIR LES .SLDPRT
+1. Dezipper dans un dossier.
+2. SolidWorks : Outils > Macro > Executer, choisir creer_pieces_cellule.swb.
+3. Les 7 pieces .SLDPRT sont enregistrees dans le meme dossier.
+Macro non testee (SolidWorks indisponible). En cas d'erreur, ouvrir les fichiers STEP puis Enregistrer sous .SLDPRT.
+Les esquisses de la macro sont modifiables mais sans cotation : ajouter les cotes avec Cotation intelligente.
+
+IMPRESSION
+Resine : 01, 05, 06, 07. Filament ou resine : 02, 03, 04 (resine conseillee pour 0,5 mm).
+Moules : faire un essai de durcissement du silicone platine sur la resine.
+
+STATUT DES COTES
+Estimees sur Extended Data Fig. 1d de Flavin et al. (environ +/-0,2 mm).
+Ajouts de conception (pas dans l'article) : rebord bas du support de bobine, support peau simplifie
+(remplace le harnais clipsable), entretoises, moules. Alesage 7,2 mm prevu pour une rondelle M3 comme collerette.
