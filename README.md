@@ -29,7 +29,6 @@ This repository serves as my central portfolio: every showcased project has its 
   Multi-agent ecosystem simulation (sheep, wolves, grass, farmer controller, speed controls, and live population graph).
 
 ### Portfolio-Hosted Software Projects
-- [**Liv'in Paris (`School_Project_Liv'inParis_CS`)**](ProgrammingProject/School_Project_Liv'inParis_CS) — C# desktop application with SQL database & Looping MCD/MLD modeling
 - [**Boogle (`Boogle_C#`)**](ProgrammingProject/Boogle_C%23) — C# word game with unit tests
 - [**Reserved Bus System (`Work_ReservedBusSystem_C_C++`)**](ProgrammingProject/Work_ReservedBusSystem_C_C%2B%2B) — C/C++ system simulation
 - [**Advanced Calculator (`CalculatriceAvancéeV2.0`)**](ProgrammingProject/CalculatriceAvanc%C3%A9eV2.0) — Python scientific calculator
@@ -50,8 +49,6 @@ This repository serves as my central portfolio: every showcased project has its 
 - [**Amortisseur**](3D_TechnicalProject/Amortisseur) — Shock absorber assembly
 - [**Jouet Helico**](3D_TechnicalProject/Jouet%20Helico) — Complete helicopter toy assembly with technical drawings (`.SLDDRW`)
 - [**Cycloide**](3D_TechnicalProject/cycloide) — Cycloidal drive mechanism
-- [**Tuto Simulink Etagère**](3D_TechnicalProject/Tuto_Simulink_Etag%C3%A8re) — Shelf CAD & SimulationXpress structural analysis
-- [**Exemple pièce_esquisse**](3D_TechnicalProject/Exemple%20pi%C3%A8ce_esquisse) — SolidWorks part & sketch exercises
 
 ---
 
