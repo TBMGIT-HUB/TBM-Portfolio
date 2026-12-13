@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" fill="none">
+  <rect width="1200" height="190" rx="12" fill="#11151C"/>
+  <rect x="1" y="1" width="1198" height="188" rx="11" stroke="#2D3748" stroke-width="1.5"/>
+  <path d="M0 44H1200" stroke="#2D3748" stroke-width="1"/>
+  <rect x="28" y="15" width="8" height="14" rx="2" fill="#D98245"/>
+  <text x="48" y="27" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2">01 // MECHANICAL &amp; INDUSTRIAL DESIGN</text>
+  <text x="1172" y="27" text-anchor="end" fill="#D98245" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.5">SOLIDWORKS · RHINO 3D · GRASSHOPPER</text>
+  <text x="48" y="102" fill="#F1F5F9" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="600">3D Technical &amp; CAD Projects</text>
+  <text x="48" y="138" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17">Assemblies, mechanical kinematics, technical drawings (.SLDDRW), parametric modeling &amp; 3D printing</text>
+  <rect x="48" y="158" width="140" height="3" rx="1.5" fill="#D98245"/>
+</svg>

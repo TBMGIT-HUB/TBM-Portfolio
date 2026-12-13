@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="150" viewBox="0 0 380 150" fill="none">
+  <rect width="380" height="150" rx="10" fill="#1A202C"/>
+  <rect x="1" y="1" width="378" height="148" rx="9" stroke="#2D3748" stroke-width="1.5"/>
+  <rect x="0" y="0" width="380" height="4" rx="2" fill="#38B2AC"/>
+  <text x="20" y="34" fill="#38B2AC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.5">02 // HARDWARE &amp; HAPTICS</text>
+  <text x="20" y="68" fill="#F1F5F9" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="600">Embedded &amp; Robotics</text>
+  <text x="20" y="96" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13">Shifumi PCB · BotBuddy · Trimodal Haptics</text>
+  <text x="20" y="128" fill="#38B2AC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">OPEN DOSSIER →</text>
+</svg>

@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Thomas Bellion Masson — Engineering Portfolio</title>
+  <meta name="description" content="Engineering portfolio of Thomas Bellion Masson: Mechanical Design, Embedded Hardware, Robotics &amp; Haptics, and Software Engineering.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,300..500&family=DM+Sans:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="profile">
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#profile" data-nav="profile">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span>TBM // PORTFOLIO</span>
+    </a>
+    <nav class="nav" aria-label="Portfolio sections">
+      <button type="button" class="nav-btn active" data-tab="profile"><span class="mono">00</span> Profile</button>
+      <button type="button" class="nav-btn" data-tab="mechanical"><span class="mono">01</span> Mechanical &amp; 3D</button>
+      <button type="button" class="nav-btn" data-tab="hardware"><span class="mono">02</span> Hardware &amp; Haptics</button>
+      <button type="button" class="nav-btn" data-tab="software"><span class="mono">03</span> Software &amp; Sim</button>
+    </nav>
+    <a class="repo-link mono" href="https://github.com/TBMGIT-HUB/TBM-Portfolio" target="_blank" rel="noopener">GitHub Repo ↗</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ==================== 00 // PROFILE ==================== -->
+  <section class="page active" id="profile" data-theme="profile">
+    <div class="wrap">
+      <p class="kicker">00 // Profile · Engineering Instrumentation &amp; Design</p>
+      <h1 class="hero-title">Thomas <em>Bellion Masson</em></h1>
+      <p class="hero-sub">Engineering student working at the intersection of <strong>mechanical CAD</strong>, <strong>embedded electronics</strong>, <strong>haptics &amp; robotics</strong>, and <strong>software systems</strong>.</p>
+
+      <!-- Centered round portrait + expandable CV tab that shifts portrait aside -->
+      <div class="showcase" id="showcase">
+        <div class="portrait-stage">
+          <figure class="portrait-wrap">
+            <div class="portrait-circle">
+              <img id="profile-img" src="assets/profile.jpg" alt="Portrait of Thomas Bellion Masson">
+            </div>
+            <figcaption class="portrait-caption mono">
+              <span>ID // TBM-2026</span>
+              <span class="status-pill">MECH · HW · SW</span>
+            </figcaption>
+          </figure>
+
+          <button type="button" class="cv-tab" id="cv-toggle" aria-expanded="false" aria-controls="cv-drawer">
+            <span class="cv-tab-arrow" aria-hidden="true">‹</span>
+            <span class="cv-tab-label mono">CV / RESUME</span>
+          </button>
+        </div>
+
+        <aside class="cv-drawer" id="cv-drawer" aria-hidden="true">
+          <div class="cv-drawer-inner">
+            <div class="cv-drawer-head">
+              <div>
+                <p class="mono cv-kicker">CURRICULUM VITAE // SYNTHESIS</p>
+                <h2>Profile &amp; Capabilities</h2>
+              </div>
+              <button type="button" class="cv-close mono" id="cv-close" aria-label="Close CV panel">✕</button>
+            </div>
+
+            <div class="cv-grid">
+              <div class="cv-block">
+                <h3 class="mono">01. Core Disciplines</h3>
+                <ul>
+                  <li><strong>Mechanical &amp; CAD:</strong> SolidWorks (parts, assemblies, drawings, molds), Rhino 3D &amp; Grasshopper, 3D printing (FDM/Resin).</li>
+                  <li><strong>Embedded &amp; Hardware:</strong> KiCad schematic &amp; PCB design, ESP32-S3, digital logic, I2S audio, IMUs &amp; actuator drive.</li>
+                  <li><strong>Software &amp; Simulation:</strong> Python (NumPy, Pillow, Pydantic, SciPy), Unity (C#), C / C++, SQL.</li>
+                </ul>
+              </div>
+              <div class="cv-block">
+                <h3 class="mono">02. Education &amp; Focus</h3>
+                <ul>
+                  <li><strong>Engineering Curriculum:</strong> ESILV (Mechanical &amp; Digital Technologies) &amp; exchange semester at Hanyang University.</li>
+                  <li><strong>Design Thinking &amp; Prototyping:</strong> Rapid physical-digital iteration, haptics research &amp; experimental tooling.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="cv-actions">
+              <a class="btn primary" id="cv-pdf-link" href="assets/cv.pdf" target="_blank" rel="noopener">Open Full CV (PDF) ↗</a>
+              <span class="mono cv-note" id="cv-pdf-note">CV PDF coming soon</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- 3 Portal Cards -->
+      <div class="section-head">
+        <p class="kicker">Directory // Three Engineering Axes</p>
+        <h2>Explore the project dossiers</h2>
+      </div>
+
+      <div class="portals">
+        <button type="button" class="portal" data-goto="mechanical" style="--card-accent:#D98245">
+          <span class="portal-id mono">01 // MECHANICAL &amp; 3D</span>
+          <h3>3D Technical &amp; CAD Projects</h3>
+          <p>SolidWorks mechanisms, functional 3D-printed card wallet, Rhino &amp; Grasshopper parametric modeling.</p>
+          <span class="portal-cta mono">Open Dossier →</span>
+        </button>
+
+        <button type="button" class="portal" data-goto="hardware" style="--card-accent:#38B2AC">
+          <span class="portal-id mono">02 // HARDWARE &amp; HAPTICS</span>
+          <h3>Electronics, Robotics &amp; Haptics</h3>
+          <p>Custom KiCad PCBs (Shifumi ESP32-S3), BotBuddy robotic head, and Trimodal Haptic Sensor (Bistable Cell).</p>
+          <span class="portal-cta mono">Open Dossier →</span>
+        </button>
+
+        <button type="button" class="portal" data-goto="software" style="--card-accent:#E05252">
+          <span class="portal-id mono">03 // SOFTWARE &amp; SIMULATION</span>
+          <h3>Programming &amp; Simulation</h3>
+          <p>Python JSON ImageFilterEngine, Unity C# Prey/Predator multi-agent simulation, C/C++ &amp; C# tools.</p>
+          <span class="portal-cta mono">Open Dossier →</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 01 // MECHANICAL & 3D ==================== -->
+  <section class="page" id="mechanical" data-theme="mechanical">
+    <div class="wrap">
+      <p class="kicker">01 // Mechanical &amp; Industrial Design · SolidWorks · Rhino 3D · Grasshopper</p>
+      <h1 class="page-title">3D Technical &amp; CAD Projects</h1>
+      <p class="page-lede">Mechanical assemblies, kinematic mechanisms, manufacturing drawings (<code>.SLDDRW</code>), and iterative product prototypes.</p>
+
+      <div class="cards-grid">
+        <article class="project-card">
+          <div class="card-top mono">
+            <span>FIG. M-01</span>
+            <span class="badge wip">WIP · FINAL JAN 2027</span>
+          </div>
+          <h3>Mechanical Card Wallet (<code>PorteCarte</code>)</h3>
+          <p>SolidWorks multi-version assemblies (<code>PorteCarte1</code> &amp; <code>PorteCarte2</code>), 3D-printable STL exports, design report PDF, and functional test video.</p>
+          <div class="specs mono"><span>SolidWorks</span><span>STL</span><span>Prototype</span></div>
+          <div class="file-drawer" data-repo-path="3D_TechnicalProject/PorteCarte_MechanicalWallet"></div>
+        </article>
+
+        <article class="project-card">
+          <div class="card-top mono">
+            <span>FIG. M-02</span>
+            <span class="badge wip">WIP · ITERATIONS V1–V2</span>
+          </div>
+          <h3>Parametric Teapot (Rhino &amp; Grasshopper)</h3>
+          <p>Early parametric surface and form-finding explorations combining Rhinoceros 3D (<code>.3dm</code>) and Grasshopper (<code>.gh</code>), kept as baseline iterations to evolve.</p>
+          <div class="specs mono"><span>Rhino 3D</span><span>Grasshopper</span><span>Parametric</span></div>
+          <div class="file-drawer" data-repo-path="3D_TechnicalProject/Theiere_Rhino_Grasshopper"></div>
+        </article>
+
+        <article class="project-card">
+          <div class="card-top mono">
+            <span>FIG. M-03</span>
+            <span class="badge ok">COMPLETED</span>
+          </div>
+          <h3>Actuator Cylinder (<code>Vérin</code>)</h3>
+          <p>Full SolidWorks cylinder assembly including body, rod, piston, seals, bushings, and fasteners.</p>
+          <div class="specs mono"><span>SolidWorks</span><span>.SLDASM</span><span>Sealing</span></div>
+          <div class="file-drawer" data-repo-path="3D_TechnicalProject/Verin"></div>
+        </article>
+
+        <article class="project-card">
+          <div class="card-top mono">
+            <span>FIG. M-04</span>
+            <span class="badge ok">COMPLETED</span>
+          </div>
+          <h3>Shock Absorber (<code>Amortisseur</code>)</h3>
+          <p>Mechanical damper sub-assembly modeled in SolidWorks with axis, base, elastic ring, and hardware.</p>
+          <div class="specs mono"><span>SolidWorks</span><span>.SLDASM</span><span>Mechanism</span></div>
+          <div class="file-drawer" data-repo-path="3D_TechnicalProject/Amortisseur"></div>
+        </article>
+
+        <article class="project-card">
+          <div class="card-top mono">
+            <span>FIG. M-05</span>
+            <span class="badge ok">COMPLETED</span>
+          </div>
+          <h3>Helicopter Toy Assembly (<code>Jouet Helico</code>)</h3>
+          <p>Complete multi-subassembly CAD model (rotor, cockpit, tail, landing wheel, payload) with 2D manufacturing drawings (<code>.SLDDRW</code>).</p>
+          <div class="specs mono"><span>SolidWorks</span><span>.SLDDRW</span><span>Multi-Assembly</span></div>
+          <div class="file-drawer" data-repo-path="3D_TechnicalProject/Jouet Helico"></div>
+        </article>
+
+        <article class="project-card">
+          <div class="card-top mono">
+            <span>FIG. M-06</span>
+            <span class="badge ok">COMPLETED</span>
+          </div>
+          <h3>Cycloidal Drive (<code>Cycloide</code>)</h3>
+          <p>Cycloidal reducer parts and assembly exploring eccentric cam geometry and motor coupling.</p>
+          <div class="specs mono"><span>SolidWorks</span><span>Kinematics</span><span>Transmission</span></div>
+          <div class="file-drawer" data-repo-path="3D_TechnicalProject/cycloide"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 02 // HARDWARE & HAPTICS ==================== -->
+  <section class="page" id="hardware" data-theme="hardware">
+    <div class="wrap">
+      <p class="kicker">02 // Electronics, Robotics &amp; Haptics · KiCad · ESP32 · Actuation</p>
+      <h1 class="page-title">Hardware &amp; Embedded Systems</h1>
+      <p class="page-lede">Custom PCB layouts, microcontroller integration, robotic assemblies, and haptic actuator engineering.</p>
+
+      <div class="cards-grid">
+        <article class="project-card">
+          <div class="card-top mono">
+            <span>FIG. E-01</span>
+            <span class="badge ok">COMPLETED · DEDICATED REPO</span>
+          </div>
+          <h3>Shifumi — Electronic Game &amp; Custom PCB</h3>
+          <p>Rock–Paper–Scissors game built on a custom KiCad PCB: <code>ESP32-S3</code> MCU, CMOS logic gates (<code>74HC164</code>, <code>74HC00</code>, <code>74HC86</code>), <code>SSD1306</code> OLED display, and <code>TPS63031DSK</code> 3.3 V regulation.</p>
+          <div class="specs mono"><span>KiCad</span><span>ESP32-S3</span><span>74HC Logic</span><span>OLED</span></div>
+          <div class="card-links">
+            <a class="btn small" href="https://github.com/TBMGIT-HUB/CircuitsCourses" target="_blank" rel="noopener">Open CircuitsCourses Repo ↗</a>
+          </div>
+          <div class="file-drawer" data-repo-override="TBMGIT-HUB/CircuitsCourses" data-repo-path=""></div>
+        </article>
+
+        <article class="project-card">
+          <div class="card-top mono">
+            <span>FIG. E-02</span>
+            <span class="badge wip">IN DEVELOPMENT · STANDALONE REPO</span>
+          </div>
+          <h3>BotBuddy — Interactive Robot Head</h3>
+          <p>Mechatronic robotic head combining a SolidWorks structural assembly, BOM tracking, and a custom KiCad board built around an <code>Arduino Nano ESP32</code>, <code>BMI160</code> IMU, <code>INMP441</code> I2S microphone, and <code>MAX98357A</code> amplifier.</p>
+          <div class="specs mono"><span>Arduino Nano ESP32</span><span>KiCad</span><span>SolidWorks</span><span>I2S Audio</span></div>
+          <div class="file-drawer" data-repo-path="Hardware_EmbeddedProject/BotBuddy_RobotHead"></div>
+        </article>
+
+        <article class="project-card wide-card">
+          <div class="card-top mono">
+            <span>FIG. E-03</span>
+            <span class="badge wip">IN DEVELOPMENT · PHASE 1</span>
+          </div>
+          <h3>Haptic Trimodal Sensor — Phase 1: Bistable Haptic Cell</h3>
+          <p>First phase of a broader <strong>Haptic Trimodal Sensor / Feedback</strong> system (pressure + vibration + future electrotactile). Focuses on prototyping a 4-module bistable actuator cell with SolidWorks CAD, resin/silicone molds, STEP/STL exports, and control studies.</p>
+          <div class="attribution-box">
+            <span class="mono attr-tag">SCIENTIFIC ATTRIBUTION</span>
+            <p>The bistable cell mechanism is <strong>inspired by and adapted from Flavin et al., <em>Nature</em> 635 (2024)</strong> (<a href="https://rogersgroup.northwestern.edu/files/2024/bioelastnature.pdf" target="_blank" rel="noopener">bioelastnature.pdf</a>) — it is not an original invention from scratch. Personal additions cover SolidWorks CAD, molding tooling, material substitutions, and upcoming KiCad electronics/control.</p>
+          </div>
+          <div class="specs mono"><span>SolidWorks</span><span>STEP / STL</span><span>Resin &amp; Silicone Molding</span><span>Haptics</span></div>
+          <div class="file-drawer" data-repo-path="Hardware_EmbeddedProject/Haptic_Trimodal_Sensor/Bistable_Cell"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 03 // SOFTWARE & SIMULATION ==================== -->
+  <section class="page" id="software" data-theme="software">
+    <div class="wrap">
+      <p class="kicker">03 // Software, Simulation &amp; Algorithms · Python · Unity C# · C / C++</p>
+      <h1 class="page-title">Programming &amp; Simulation Projects</h1>
+      <p class="page-lede">Modular image-processing pipelines, real-time multi-agent 3D simulations, and core C# / C++ / Python engineering applications.</p>
+
+      <div class="cards-grid">
+        <article class="project-card">
+          <div class="card-top mono">
+            <span>FIG. S-01</span>
+            <span class="badge ok">COMPLETED · DEDICATED REPO</span>
+          </div>
+          <h3>ImageFilterEngine (Python)</h3>
+          <p>JSON-driven multi-layer image filtering and blending engine using Pydantic schema validation, NumPy/SciPy/Pillow transforms, modular filter registry, and test fixtures.</p>
+          <div class="specs mono"><span>Python 3.13</span><span>NumPy</span><span>Pillow</span><span>Pydantic</span></div>
+          <div class="card-links">
+            <a class="btn small" href="https://github.com/PTerribleRedactor/ImageFilterEngine" target="_blank" rel="noopener">Open ImageFilterEngine Repo ↗</a>
+          </div>
+          <div class="file-drawer" data-repo-override="PTerribleRedactor/ImageFilterEngine" data-repo-path=""></div>
+        </article>
+
+        <article class="project-card">
+          <div class="card-top mono">
+            <span>FIG. S-02</span>
+            <span class="badge ok">COMPLETED · DEDICATED REPO</span>
+          </div>
+          <h3>Prey / Predator Ecosystem Simulation (Unity)</h3>
+          <p>Multi-agent 3D ecosystem simulation (sheep, wolves, grass regrowth, farmer controller) with time-scale shortcuts (<code>×1</code>–<code>×8</code>) and a live HUD population plot (<code>F2</code>).</p>
+          <div class="specs mono"><span>Unity</span><span>C#</span><span>Multi-Agent</span><span>HUD</span></div>
+          <div class="card-links">
+            <a class="btn small" href="https://github.com/TBMGIT-HUB/WorkShop3_CompScie_Unity" target="_blank" rel="noopener">Open Unity Simulation Repo ↗</a>
+          </div>
+          <div class="file-drawer" data-repo-override="TBMGIT-HUB/WorkShop3_CompScie_Unity" data-repo-path="Assets/Scripts"></div>
+        </article>
+
+        <article class="project-card">
+          <div class="card-top mono">
+            <span>FIG. S-03</span>
+            <span class="badge ok">PORTFOLIO-HOSTED</span>
+          </div>
+          <h3>Reserved Bus System (C / C++)</h3>
+          <p>Low-level bus reservation and scheduling simulation implemented in C and C++.</p>
+          <div class="specs mono"><span>C</span><span>C++</span><span>Systems</span></div>
+          <div class="file-drawer" data-repo-path="ProgrammingProject/Work_ReservedBusSystem_C_C++"></div>
+        </article>
+
+        <article class="project-card">
+          <div class="card-top mono">
+            <span>FIG. S-04</span>
+            <span class="badge ok">PORTFOLIO-HOSTED</span>
+          </div>
+          <h3>Advanced Calculator V2.0 (Python)</h3>
+          <p>Scientific and extended calculation utility developed in Python.</p>
+          <div class="specs mono"><span>Python</span><span>Tooling</span></div>
+          <div class="file-drawer" data-repo-path="ProgrammingProject/CalculatriceAvancéeV2.0"></div>
+        </article>
+
+        <article class="project-card">
+          <div class="card-top mono">
+            <span>FIG. S-05</span>
+            <span class="badge ok">PORTFOLIO-HOSTED</span>
+          </div>
+          <h3>Boogle (C#)</h3>
+          <p>Object-oriented C# word game featuring board generation, dictionary lookup, player scoring, and unit tests.</p>
+          <div class="specs mono"><span>C#</span><span>OOP</span><span>Unit Tests</span></div>
+          <div class="file-drawer" data-repo-path="ProgrammingProject/Boogle_C#"></div>
+        </article>
+
+        <article class="project-card">
+          <div class="card-top mono">
+            <span>FIG. S-06</span>
+            <span class="badge ok">PORTFOLIO-HOSTED</span>
+          </div>
+          <h3>Game of Life / Labyrinth / Nim (C#)</h3>
+          <p>Algorithmic &amp; OOP C# implementations: Conway's Game of Life, procedural labyrinth traversal, and matchstick strategy game.</p>
+          <div class="specs mono"><span>C#</span><span>Algorithms</span><span>OOP</span></div>
+          <div class="file-drawer" data-repo-path="ProgrammingProject/GameOfLife_C#"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ==================== 2-LINE CORPORATE / ENGINEERING FOOTER BANNER (ALL PAGES) ==================== -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-row footer-row-1">
+      <div class="footer-id">
+        <span class="footer-accent-bar" aria-hidden="true"></span>
+        <strong>THOMAS BELLION MASSON</strong>
+        <span class="sep">·</span>
+        <span>Engineering Student — Mechanical Design · Embedded Hardware · Robotics · Software</span>
+      </div>
+      <div class="footer-meta mono">TBM-PORTFOLIO · REV. 2026</div>
+    </div>
+    <div class="footer-row footer-row-2 mono">
+      <div class="footer-contacts">
+        <a href="mailto:thomas.bellion.masson@gmail.com">✉ thomas.bellion.masson@gmail.com</a>
+        <span class="sep">|</span>
+        <a href="https://github.com/TBMGIT-HUB" target="_blank" rel="noopener">GitHub: TBMGIT-HUB</a>
+        <span class="sep">|</span>
+        <button type="button" class="footer-cv-btn" id="footer-cv-btn">Open CV</button>
+      </div>
+      <div class="footer-quicknav">
+        <a href="#profile" data-nav="profile">00 Profile</a>
+        <span>·</span>
+        <a href="#mechanical" data-nav="mechanical">01 Mechanical</a>
+        <span>·</span>
+        <a href="#hardware" data-nav="hardware">02 Hardware</a>
+        <span>·</span>
+        <a href="#software" data-nav="software">03 Software</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

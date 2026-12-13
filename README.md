@@ -1,58 +1,73 @@
-# TBM-Portfolio
+<p align="center">
+  <img src="assets/banner-home.svg" alt="TBM-Portfolio — Thomas Bellion Masson" width="100%">
+</p>
 
-Hi, I'm **Thomas Bellion Masson**, an Engineering student passionate about **mechanical design, embedded hardware, software development, robotics and haptic devices for the medical field**.
-
-This repository serves as my central portfolio: every showcased project has its own dedicated folder here—either hosting the project files directly or serving as a reference entry linking to its standalone GitHub repository.
-
----
-
-## Hardware, Embedded & Robotics (`Hardware_EmbeddedProject/`)
-
-### Completed
-- [**Shifumi — Electronic Game & Custom PCB**](Hardware_EmbeddedProject/Shifumi_PCB_ESP32S3) → [TBMGIT-HUB/CircuitsCourses](https://github.com/TBMGIT-HUB/CircuitsCourses)  
-  Custom KiCad PCB for a Rock–Paper–Scissors electronic game (`ESP32-S3`, `74HC164`/`74HC00`/`74HC86` logic ICs, `SSD1306` OLED, `TPS63031DSK` 3.3 V regulator).
-
-### Projects in Development
-- [**BotBuddy — Interactive Robot Head**](Hardware_EmbeddedProject/BotBuddy_RobotHead) *(Standalone repo — In Development)*  
-  SolidWorks mechanical head assembly + BOM + KiCad electronics (`Arduino Nano ESP32`, `BMI160` IMU, `INMP441` I2S mic, `MAX98357A` I2S amp).
-- [**Haptic Trimodal Sensor — Bistable Haptic Cell (`Bistable_Cell/`)**](Hardware_EmbeddedProject/Haptic_Trimodal_Sensor) *(In Development)*  
-  First phase of a larger **haptic trimodal sensor** project (pressure, vibration, and later electrotactile feedback). Inspired by and adapted from **Flavin et al., *Nature* 635 (2024)** ([bioelastnature.pdf](https://rogersgroup.northwestern.edu/files/2024/bioelastnature.pdf)), with custom SolidWorks CAD, resin/silicone molding tooling, STEP/STL exports, and upcoming KiCad/control integration hosted in `Hardware_EmbeddedProject/Haptic_Trimodal_Sensor/Bistable_Cell/`.
+<p align="center">
+  <a href="https://tbmgit-hub.github.io/TBM-Portfolio/#profile"><strong>🌐 Interactive Dark Portfolio (GitHub Pages)</strong></a> ·
+  <a href="3D_TechnicalProject/README.md">01 Mechanical &amp; 3D</a> ·
+  <a href="Hardware_EmbeddedProject/README.md">02 Hardware &amp; Haptics</a> ·
+  <a href="ProgrammingProject/README.md">03 Software &amp; Sim</a>
+</p>
 
 ---
 
-## Software & Simulation Projects (`ProgrammingProject/`)
+## `00 //` Profile &amp; CV
 
-### Completed (Dedicated Repositories)
-- [**ImageFilterEngine (Python)**](ProgrammingProject/ImageFilterEngine_Python) → [PTerribleRedactor/ImageFilterEngine](https://github.com/PTerribleRedactor/ImageFilterEngine)  
-  JSON-driven multi-layer image filtering and blending engine (`numpy`, `pillow`, `pydantic`, `scipy`).
-- [**Prey / Predator Simulation (Unity / C#)**](ProgrammingProject/PreyPredator_Unity_Simulation) → [TBMGIT-HUB/WorkShop3_CompScie_Unity](https://github.com/TBMGIT-HUB/WorkShop3_CompScie_Unity)  
-  Multi-agent ecosystem simulation (sheep, wolves, grass, farmer controller, speed controls, and live population graph).
-
-### Portfolio-Hosted Software Projects
-- [**Boogle (`Boogle_C#`)**](ProgrammingProject/Boogle_C%23) — C# word game with unit tests
-- [**Reserved Bus System (`Work_ReservedBusSystem_C_C++`)**](ProgrammingProject/Work_ReservedBusSystem_C_C%2B%2B) — C/C++ system simulation
-- [**Advanced Calculator (`CalculatriceAvancéeV2.0`)**](ProgrammingProject/CalculatriceAvanc%C3%A9eV2.0) — Python scientific calculator
-- [**Game of Life (`GameOfLife_C#`)**](ProgrammingProject/GameOfLife_C%23), [**Labyrinth (`JeuLabyrinthe_C#`)**](ProgrammingProject/JeuLabyrinthe_C%23), [**Nim / Matchsticks (`JeuAllumettes_C#`)**](ProgrammingProject/JeuAllumettes_C%23) — C# OOP & algorithmic projects
-
----
-
-## 3D Mechanical & Industrial Design (`3D_TechnicalProject/`)
-
-### Recent & Ongoing CAD Work
-- [**Mechanical Card Wallet (`PorteCarte_MechanicalWallet`)**](3D_TechnicalProject/PorteCarte_MechanicalWallet) *(WIP — Final version planned for January 2027)*  
-  SolidWorks multi-version assemblies, 3D-printable STL exports, functional demo video, and design report.
-- [**Parametric Teapot (`Theiere_Rhino_Grasshopper`)**](3D_TechnicalProject/Theiere_Rhino_Grasshopper) *(WIP — Early iterations v1–v2 to be evolved)*  
-  Rhino 3D (`.3dm`) and Grasshopper (`.gh`) parametric modeling iterations.
-
-### SolidWorks Assemblies & Mechanisms
-- [**Verin**](3D_TechnicalProject/Verin) — Hydraulic/pneumatic cylinder assembly & components
-- [**Amortisseur**](3D_TechnicalProject/Amortisseur) — Shock absorber assembly
-- [**Jouet Helico**](3D_TechnicalProject/Jouet%20Helico) — Complete helicopter toy assembly with technical drawings (`.SLDDRW`)
-- [**Cycloide**](3D_TechnicalProject/cycloide) — Cycloidal drive mechanism
+<table align="center">
+  <tr>
+    <td align="center" valign="top" width="250">
+      <img src="assets/profile-round.png" alt="Thomas Bellion Masson" width="220">
+    </td>
+    <td valign="top">
+      <details>
+        <summary><strong>📄 CV / Resume — Click to expand</strong></summary>
+        <br>
+        <strong>Thomas Bellion Masson</strong> — Engineering Student<br>
+        <em>Mechanical Design · Embedded Electronics · Robotics &amp; Haptics · Software</em>
+        <ul>
+          <li><strong>Mechanical &amp; CAD:</strong> SolidWorks (assemblies, drawings, molds), Rhino 3D, Grasshopper, 3D printing (FDM / Resin).</li>
+          <li><strong>Embedded &amp; Hardware:</strong> KiCad PCB design, ESP32-S3, digital logic, I2S audio, IMUs &amp; haptic actuation.</li>
+          <li><strong>Software &amp; Simulation:</strong> Python (NumPy, Pillow, Pydantic, SciPy), Unity (C#), C / C++, SQL.</li>
+          <li><strong>Interactive CV &amp; PDF:</strong> <a href="https://tbmgit-hub.github.io/TBM-Portfolio/#profile">View on GitHub Pages</a></li>
+        </ul>
+      </details>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Contact
+## `01–03 //` Engineering Dossiers
 
-- **Email:** thomas.bellion.masson@gmail.com
-- **GitHub:** [TBMGIT-HUB](https://github.com/TBMGIT-HUB)
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="3D_TechnicalProject/README.md">
+        <img src="assets/card-mechanical.svg" alt="01 Mechanical &amp; 3D" width="100%">
+      </a>
+    </td>
+    <td align="center" width="33%">
+      <a href="Hardware_EmbeddedProject/README.md">
+        <img src="assets/card-hardware.svg" alt="02 Hardware &amp; Haptics" width="100%">
+      </a>
+    </td>
+    <td align="center" width="33%">
+      <a href="ProgrammingProject/README.md">
+        <img src="assets/card-software.svg" alt="03 Software &amp; Simulation" width="100%">
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
+
+<p align="center">
+  <img src="assets/footer-banner.svg" alt="Thomas Bellion Masson — Contact &amp; Portfolio Footer" width="100%">
+</p>
+
+<p align="center">
+  <strong>Thomas Bellion Masson</strong> · Engineering Portfolio (Mechanical · Hardware · Robotics · Software)<br>
+  📧 <a href="mailto:thomas.bellion.masson@gmail.com">thomas.bellion.masson@gmail.com</a> ·
+  💻 <a href="https://github.com/TBMGIT-HUB">github.com/TBMGIT-HUB</a> ·
+  🌐 <a href="https://tbmgit-hub.github.io/TBM-Portfolio/">Interactive Site</a>
+</p>
