@@ -4,36 +4,61 @@ const PAGES = ["profile", "mechanical", "hardware", "software"];
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
+/* ---------- SCROLL REVEAL (matching Product_Design_Lampshade) ---------- */
+const io = new IntersectionObserver(
+  entries => entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add("in");
+      io.unobserve(e.target);
+    }
+  }),
+  { threshold: 0.1 }
+);
+
+function observeReveals() {
+  $$(".panel.active .reveal:not(.in)").forEach((el, i) => {
+    el.style.transitionDelay = (i % 4) * 70 + "ms";
+    io.observe(el);
+  });
+}
+
 /* ---------- PAGE NAVIGATION & DYNAMIC THEME ---------- */
-function setPage(name, push = true) {
+function setPage(name, { push = true, scrollToTabs = false } = {}) {
   if (!PAGES.includes(name)) name = "profile";
   document.body.dataset.theme = name;
 
-  $$(".page").forEach(p => p.classList.toggle("active", p.id === name));
+  $$(".panel").forEach(p => p.classList.toggle("active", p.id === name));
   $$(".nav-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === name));
 
   if (push) history.replaceState(null, "", "#" + name);
-  window.scrollTo({ top: 0, behavior: "smooth" });
+  observeReveals();
+
+  if (scrollToTabs) {
+    const top = $("#content").getBoundingClientRect().top + scrollY;
+    window.scrollTo({ top, behavior: "smooth" });
+  }
 }
 
 $$(".nav-btn").forEach(btn =>
-  btn.addEventListener("click", () => setPage(btn.dataset.tab))
+  btn.addEventListener("click", () => setPage(btn.dataset.tab, { scrollToTabs: true }))
 );
 
 $$("[data-goto]").forEach(btn =>
-  btn.addEventListener("click", () => setPage(btn.dataset.goto))
+  btn.addEventListener("click", () => setPage(btn.dataset.goto, { scrollToTabs: true }))
 );
 
 $$("[data-nav]").forEach(link =>
   link.addEventListener("click", e => {
     e.preventDefault();
-    setPage(link.dataset.nav);
+    const target = link.dataset.nav;
+    setPage(target, { scrollToTabs: target !== "profile" });
+    if (target === "profile") window.scrollTo({ top: 0, behavior: "smooth" });
   })
 );
 
-addEventListener("hashchange", () => setPage(location.hash.slice(1), false));
+addEventListener("hashchange", () => setPage(location.hash.slice(1), { push: false }));
 
-/* ---------- CENTERED PORTRAIT + EXPANDABLE CV DRAWER ---------- */
+/* ---------- CENTERED ROUND PORTRAIT + EXPANDABLE CV DRAWER ---------- */
 const showcase = $("#showcase");
 const cvToggle = $("#cv-toggle");
 const cvClose = $("#cv-close");
@@ -53,7 +78,8 @@ cvToggle.addEventListener("click", () => {
 cvClose.addEventListener("click", () => setCvOpen(false));
 
 footerCvBtn.addEventListener("click", () => {
-  setPage("profile");
+  setPage("profile", { scrollToTabs: false });
+  window.scrollTo({ top: 0, behavior: "smooth" });
   setCvOpen(true);
 });
 
@@ -66,13 +92,13 @@ fetch("assets/cv.pdf", { method: "HEAD" })
       $("#cv-pdf-note").textContent = "CV PDF coming soon";
       $("#cv-pdf-link").addEventListener("click", e => {
         e.preventDefault();
-        $("#cv-pdf-note").textContent = "CV PDF will be added soon (docs/assets/cv.pdf).";
+        $("#cv-pdf-note").textContent = "CV PDF will be added soon (assets/cv.pdf).";
       });
     }
   })
   .catch(() => {});
 
-/* ---------- GITHUB LIVE FILE BROWSER FOR EACH PROJECT ---------- */
+/* ---------- GITHUB LIVE FILE BROWSER ---------- */
 const fmtBytes = n =>
   n > 1e6 ? (n / 1e6).toFixed(1) + " MB" :
   n > 1e3 ? Math.round(n / 1e3) + " KB" :
@@ -138,4 +164,4 @@ $$(".file-drawer").forEach(drawer => {
   });
 });
 
-setPage(location.hash.slice(1) || "profile", false);
+setPage(location.hash.slice(1) || "profile", { push: false });

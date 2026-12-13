@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" fill="none">
-  <rect width="1200" height="92" rx="10" fill="#11151C"/>
-  <rect x="1" y="1" width="1198" height="90" rx="9" stroke="#2D3748" stroke-width="1.5"/>
-  <rect x="18" y="22" width="4" height="48" rx="2" fill="#E09F3E"/>
-  <text x="36" y="38" fill="#F1F5F9" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="600">THOMAS BELLION MASSON  ·  Engineering Student (Mechanical Design · Embedded Hardware · Robotics · Software)</text>
-  <text x="1176" y="38" text-anchor="end" fill="#E09F3E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1">TBM-PORTFOLIO · 2026</text>
-  <path d="M36 51H1176" stroke="#2D3748" stroke-width="1"/>
-  <text x="36" y="72" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">CONTACT: thomas.bellion.masson@gmail.com   |   GITHUB: github.com/TBMGIT-HUB   |   WEB: tbmgit-hub.github.io/TBM-Portfolio</text>
-</svg>
